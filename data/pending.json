@@ -1,0 +1,9 @@
+{
+  "created": 1796033595.8161433,
+  "date": "2026-11-30",
+  "post": "Writing code with AI is fast, but who actually verifies that it works?\n\nA recent report points out a big reality check: the speed you gain from AI coding often gets lost during code review.\n\nMany freshers think their job is just prompting an AI tool to dump 200 lines of code into a project. But senior engineers do not get impressed by speed alone. They care about correctness, edge cases, and maintainability.\n\nIf you cannot explain why a line of code is there, you do not really own that code.\n\nHere is a practical tip for your interview prep and daily practice:\n\nSpend less time generating code and more time reviewing it. Take AI-generated snippets and deliberately look for hidden bugs, security gaps, and performance traps.\n\nBeing able to critically review code is what will separate you from hundreds of other applicants relying entirely on automation.\n\nHow much time do you spend reviewing code compared to writing it?\n\n#SoftwareEngineering #CodeReview #CareerAdvice #FreshersJobs #WebDevelopment",
+  "headline": "Why Code Review Skills Beat Fast AI Generation",
+  "alt": "An abstract illustration depicting software code inspection and review.",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWtqS3kyNU9wYXctMEc1ZEpRaTc4cDlOcENXeG00WEZ1ZkFqUkNTSDUydVRyYUVyakl3S3VRa1BGbDQwT2QyV24weFktQXhCWnJhaHZ1S3Zaa1NIMF9oQ2ZISWpYRHVscHR4dVQ5UXJJZDVJejRVeXYyM0NBYXBqenBqTVl1QQ?oc=5",
+  "title": "Efficiency gains from AI coding can be lost in review - TechInformed"
+}
