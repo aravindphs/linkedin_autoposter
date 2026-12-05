@@ -1,0 +1,9 @@
+{
+  "created": 1796462999.6627684,
+  "date": "2026-12-05",
+  "post": "Want to build AI agents, but don't know where to start?\n\nMany students jump directly into complex frameworks and get confused immediately.\n\nYou do not need ten different tools to begin. Here is a simple 3-step study roadmap.\n\nStep 1: Understand the core loop. An AI agent is just an LLM given a goal, a set of tools, and the autonomy to decide next actions.\n\nStep 2: Learn tool calling. Teach your model to pick functions and read real data, like searching the web or querying a database.\n\nStep 3: Add memory and feedback. Let the model evaluate its own output and retry when an action fails.\n\nStart by writing plain Python scripts before touching heavy agent libraries. That makes debugging easy.\n\nOnce you build one simple lead researcher or task automation agent, your resume stands out immediately.\n\nWhich tool are you planning to connect to an LLM first?\n\n#SoftwareEngineering #AIAgents #Python #CareerGuidance #CodingRoadmap",
+  "headline": "A Beginner Roadmap to Building AI Agents",
+  "alt": "An abstract flat vector illustration showing an iterative feedback loop connecting a central processor node to external digital tools.",
+  "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+  "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent"
+}
