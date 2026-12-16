@@ -40,5 +40,11 @@
     "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
     "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
     "status": "posted"
+  },
+  {
+    "date": "2026-12-16",
+    "link": "https://dev.to/mehmetakar/before-you-add-an-index-to-mysql-check-these-three-things-1bf1",
+    "title": "Before you add an index to MySQL, check these three things",
+    "status": "posted"
   }
 ]
