@@ -1,0 +1,9 @@
+{
+  "created": 1797424970.4371479,
+  "date": "2026-12-16",
+  "post": "A database query is slow, so you add an index. But is it actually helping?\n\nMost developers guess where to place indexes. Sometimes the query stays slow, or it works fine for a week and slows down again.\n\nBefore you add another index to MySQL, run EXPLAIN first.\n\nJust prefix your SQL statement with EXPLAIN and hit execute. For example: EXPLAIN SELECT * FROM users WHERE email = 'test@example.com';\n\nIt takes less than a minute to read the execution plan.\n\nLook at three key columns: type, possible_keys, and rows. If type says ALL, the database is scanning every single row in your table.\n\nIf rows is huge compared to what you actually need, your query is doing wasted work. Only add an index once you see the exact table scan taking place.\n\nMeasuring first will save your database memory and write performance.\n\nHave you tried reading an EXPLAIN plan in your projects yet?\n\n#Database #SQL #WebDevelopment #SoftwareEngineering #BackendDevelopment",
+  "headline": "Fix Slow Database Queries with EXPLAIN",
+  "alt": "An abstract illustration of a database cylinder being inspected by a magnifying glass.",
+  "link": "https://dev.to/mehmetakar/before-you-add-an-index-to-mysql-check-these-three-things-1bf1",
+  "title": "Before you add an index to MySQL, check these three things"
+}
