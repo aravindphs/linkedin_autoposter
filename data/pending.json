@@ -1,0 +1,9 @@
+{
+  "created": 1798011588.5867057,
+  "date": "2026-12-23",
+  "post": "How do you test user invite flows without accidentally emailing real people?\n\nMany freshers type their personal email or, worse, real user emails into staging forms.\n\nThen a broken invitation email lands in an actual inbox.\n\nHere is a simple trick you can use today:\n\nMost modern email providers support plus addressing (subaddressing).\n\nIf your email is dev@example.com, you can send invites to dev+test1@example.com or dev+admin@example.com.\n\nYour application treats each as a unique registered user, but all verification links land right in your primary inbox.\n\nYou can test signup limits, referral links, and role permissions thoroughly without touching real data.\n\nAnother reliable option for local development is using mock SMTP tools like MailHog or Inbucket to capture outgoing mail entirely.\n\nTesting edge cases safely is a basic habit interviewers look for when discussing project implementations.\n\nHow do you handle email testing in your current projects?\n\n#SoftwareTesting #WebDevelopment #CodingTips #BackendDevelopment #TechLearners",
+  "headline": "Safely Test Email Invite Flows Without Spamming Users",
+  "alt": "Illustration showing multiple test email envelopes routing into a single secure inbox system.",
+  "link": "https://dev.to/binothehencode10/how-to-test-team-invites-and-referral-flows-with-fake-users-without-emailing-real-people-a02",
+  "title": "How to Test Team Invites and Referral Flows With Fake Users (Without Emailing Real People)"
+}
